@@ -1,6 +1,6 @@
 ## Hello! 👋
 - 😄 My name is Jaime (he/him), pronounced (*hi-mae*) although I'm very used to (*jay-me*) as well
-- 🏢 I'm a former web developer turned manager, currently working at [change.org](https://change.org)
+- 🏢 I'm a former web developer turned manager, turned manager of agents
 - ✉️ Look at my [GitHub profile](https://github.com/jaimerodas) or my [website](https://jaime.dev) for ways to contact me
 
 <!--
